@@ -1,0 +1,5 @@
+.env
+.venv/
+data/warehouse/runs/
+__pycache__/
+*.py[cod]
